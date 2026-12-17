@@ -26,6 +26,7 @@ The order matters less than finishing each stage properly. Excel and SQL come fi
 **You are ready when you can:** take a messy sales export, clean it, and build a one-page monthly report with a pivot table and two charts, in under an hour.
 
 **Free resources**
+- [Excel and Google Sheets formulas cheatsheet](https://github.com/SikhoNow/excel-formulas-for-data-analysts)
 - [Excel skills every data analyst is tested on](https://sikhonow.in/blog/excel-skills-every-data-analyst-is-tested-on)
 - [Excel and Google Sheets functions for data analysis](https://sikhonow.in/blog/excel-google-sheets-functions-for-data-analysis)
 - [Excel glossary terms with examples](https://github.com/SikhoNow/data-analytics-glossary/blob/main/terms/excel.md)
@@ -41,6 +42,7 @@ The order matters less than finishing each stage properly. Excel and SQL come fi
 **You are ready when you can:** solve medium problems on joins and window functions without looking at hints, and explain why your query is correct.
 
 **Free resources**
+- [SQL cheatsheet with real outputs](https://github.com/SikhoNow/sql-cheatsheet-for-data-analysts)
 - [30 SQL practice problems with solutions](https://github.com/SikhoNow/sql-practice-problems), or [run them in your browser](https://sikhonow.in/sql-practice)
 - [Learn SQL from scratch: a 30-day plan](https://sikhonow.in/blog/learn-sql-from-scratch-30-day-plan)
 - [SQL interview questions for data analysts](https://sikhonow.in/blog/sql-interview-questions-for-data-analysts)
@@ -71,6 +73,7 @@ The order matters less than finishing each stage properly. Excel and SQL come fi
 **You are ready when you can:** build a 2-page dashboard from two related tables, with correct relationships and 5 or more DAX measures you can explain.
 
 **Free resources**
+- [Power BI DAX cheatsheet](https://github.com/SikhoNow/power-bi-dax-cheatsheet)
 - [Power BI for beginners: your first dashboard](https://sikhonow.in/blog/power-bi-for-beginners-first-dashboard)
 - [Power BI DAX interview questions](https://sikhonow.in/blog/power-bi-dax-interview-questions-freshers)
 - [Power BI glossary terms with examples](https://github.com/SikhoNow/data-analytics-glossary/blob/main/terms/power-bi.md)
@@ -85,6 +88,7 @@ The order matters less than finishing each stage properly. Excel and SQL come fi
 **You are ready when you can:** load a CSV, clean it, answer five business questions with pandas, and chart the results in one notebook.
 
 **Free resources**
+- [8 pandas notebooks you can run in Colab](https://github.com/SikhoNow/pandas-for-data-analysts)
 - [Python for data analysis: 10 pandas examples](https://sikhonow.in/blog/python-for-data-analysis-pandas-10-examples)
 - [pandas interview questions](https://sikhonow.in/blog/python-pandas-interview-questions-data-analysts)
 - [Python glossary terms with examples](https://github.com/SikhoNow/data-analytics-glossary/blob/main/terms/python.md)
@@ -118,6 +122,7 @@ Build 2 or 3 projects you can explain end to end: the business question, the dat
 
 ## Stage 8: Resume and interviews
 
+- [100 interview questions with model answers](https://github.com/SikhoNow/data-analyst-interview-questions)
 - [Data analyst resume for freshers](https://sikhonow.in/blog/data-analyst-resume-for-freshers)
 - [Data analyst case study interview](https://sikhonow.in/blog/data-analyst-case-study-interview)
 - [How to get your first data analyst job](https://sikhonow.in/blog/how-to-get-first-data-analyst-job)
